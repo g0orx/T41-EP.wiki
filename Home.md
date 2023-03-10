@@ -28,8 +28,8 @@ Below are some images of the boards.
    The Main board IDC connector Pin 8 is connected to Pin 18 (SDA) of the Teensy 4.1.
    The Main board IDC connector PIN 10 is connected to PIN 19 (SCL) of the Teensy 4.1.
   
-### Schematic - FrontPanel_Schematic.pdf
-### Gerber Files - FrontPanel-1.4.zip
+### Schematic - FrontPanel_Schematic.pdf https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Schematic.pdf
+### Gerber Files - FrontPanel-1.4.zip https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel-1.4.zip
 
 Front Panel - Front
 ![FrontPanel Front](https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Front.png)
