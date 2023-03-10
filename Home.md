@@ -4,8 +4,6 @@
 
 ### Schematic - FrontPanel_Schematic.pdf
 ### Gerber Files - FrontPanel-1.4.zip
-### Front view - FrontPanel_Front.png
-### Back View - FrontPanel_Back.png
 
 Front Panel - Front
 ![FrontPanel Front](https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Front.png)
