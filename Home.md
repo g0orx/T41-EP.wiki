@@ -27,7 +27,9 @@ Below are some images of the boards.
    The Main board IDC connector is modified to have the trace at PIN 8 cut (goes to Pin 15 of Teensy 4.1).
    The Main board IDC connector Pin 8 is connected to Pin 18 (SDA) of the Teensy 4.1.
    The Main board IDC connector PIN 10 is connected to PIN 19 (SCL) of the Teensy 4.1.
-  
+ 
+   The PCB is designed to fit the 3D printed front panel.
+
 ### Schematic - https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Schematic.pdf
 ### Gerber Files - https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel-1.4.zip
 
