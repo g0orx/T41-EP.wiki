@@ -53,7 +53,6 @@ Power Supply - Back
 ![PowerSupply Front](https://github.com/g0orx/T41-EP/blob/main/Power/T41Power_Back.png)
 
 PicoPSU - DC DC Converter
-
 ![PowerSupply PicoPSU](https://github.com/g0orx/T41-EP/blob/main/Power/picopsu-80-dc-dc-power-converter.jpg)
 
 
