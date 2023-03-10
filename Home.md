@@ -10,6 +10,24 @@ Below are some images of the boards.
 
 ## Front Panel using MCP23017 port expanders.
 
+   The front panel consists of 2 MCP23017 16 bit I/O port expanders.
+   Each device is controlled through the I2C bus and the devices use the I2C address 0x20 and 0x21.
+
+   The device at 0x20 has switches 1..16 connected to it.
+
+   The device at 0x21 has the switches 17 and 18, encoder 1..4 switches, encoder 1..4 A and B and 2 output LEDS.
+
+   An interrupt is generated when an I/O port input changes state.
+
+   The device at 0x20 generates an interrupt on pin 39 (pulls it low) - Pin 7 of the IDC connector.
+   The device at 0x21 generates an interrupt on pin 17 (pulls it low) - Pin 9 of the IDC connector.
+
+   The IDC connector is connected to Tune/Filter IDC connector of the Main Board.
+
+   The Main board IDC connector is modified to have the trace at PIN 8 cut (goes to Pin 15 of Teensy 4.1).
+   The Main board IDC connector Pin 8 is connected to Pin 18 (SDA) of the Teensy 4.1.
+   The Main board IDC connector PIN 10 is connected to PIN 19 (SCL) of the Teensy 4.1.
+  
 ### Schematic - FrontPanel_Schematic.pdf
 ### Gerber Files - FrontPanel-1.4.zip
 
@@ -35,4 +53,6 @@ Power Supply - Back
 PicoPSU - DC DC Converter
 
 ![PowerSupply PicoPSU](https://github.com/g0orx/T41-EP/blob/main/Power/picopsu-80-dc-dc-power-converter.jpg)
+
+
 
