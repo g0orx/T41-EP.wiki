@@ -19,7 +19,12 @@ Front Panel - Back
 ## Power supply for ATX 20 pin supply
 
 Power Supply - Front
-![FrontPanel Front](https://github.com/g0orx/T41-EP/blob/main/Power/T41Power_Front.png)
+![PowerSupply Front](https://github.com/g0orx/T41-EP/blob/main/Power/T41Power_Front.png)
 
 Power Supply - Back
-![FrontPanel Front](https://github.com/g0orx/T41-EP/blob/main/Power/T41Power_Back.png)
+![PowerSupply Front](https://github.com/g0orx/T41-EP/blob/main/Power/T41Power_Back.png)
+
+PicoPSU - DC DC Converter
+
+![PowerSupply PicoPSU](https://github.com/g0orx/T41-EP/blob/main/Power/picopsu-80-dc-dc-power-converter.jpg)
+
