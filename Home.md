@@ -1,5 +1,7 @@
 # T41-EP Wiki
 
+## **Note that the Front Panel has been changed to use Wire1 I2C interface and the latest Gerbers (1.5) have been modified to use the existing IDC connector without changes to the Main Board**
+
 I have made the following changes to my version of the T41-EP SDT.
 
 Having used the MCP23017 port expander in a previous project I decided to make a PCB to mount the Encoders and switches on a single board that would be interfaced using the I2C bus.  The advantage is that there are less connections to the Main board (only uses one of the 10 way ribbon cables), has enough ports to include the switches on the encoders and has 2 left over that are used as outputs for LEDs.  Currently I have been using the LEDs for debugging the board, but they could be used to indicate more status.
