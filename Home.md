@@ -19,19 +19,17 @@ Below are some images of the boards.
 
    An interrupt is generated when an I/O port input changes state.
 
-   The device at 0x20 generates an interrupt on pin 39 (pulls it low) - Pin 7 of the IDC connector.
-   The device at 0x21 generates an interrupt on pin 17 (pulls it low) - Pin 9 of the IDC connector.
+   The device at 0x20 generates an interrupt on pin 14 (pulls it low) - Pin 6 of the IDC connector.
+   The device at 0x21 generates an interrupt on pin 15 (pulls it low) - Pin 8 of the IDC connector.
+
+   The code uses Wire1 which uses SCL1 on pin 16 - Pin 5 of the IDC connector and SDA1 on Pin 17 - Pin 7 of the IDC connector
 
    The IDC connector is connected to Tune/Filter IDC connector of the Main Board.
-
-   The Main board IDC connector is modified to have the trace at PIN 8 cut (goes to Pin 15 of Teensy 4.1).
-   The Main board IDC connector Pin 8 is connected to Pin 18 (SDA) of the Teensy 4.1.
-   The Main board IDC connector PIN 10 is connected to PIN 19 (SCL) of the Teensy 4.1.
  
    The PCB is designed to fit the 3D printed front panel.
 
 ### Schematic - https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Schematic.pdf
-### Gerber Files - https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel-1.4.zip
+### Gerber Files - https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel-1.5.zip
 
 Front Panel - Front
 ![FrontPanel Front](https://github.com/g0orx/T41-EP/blob/main/FrontPanel/FrontPanel_Front.png)
