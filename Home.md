@@ -4,6 +4,8 @@
 
 I have made the following changes to my version of the T41-EP SDT.
 
+Added 5" Touch screen interface.  The 5" touch screen uses the GSL1680 controller chip. I found a library but it did not work. I have mad my own branch of the library at https://github.com/g0orx/GLS1680 that includes the latest firmware from buydisplay.com. It also contains one change to the begin function to define which Wire interface to use and to define the location of the firmware to be in FLASHMEM as it take a lot of space.
+
 Having used the MCP23017 port expander in a previous project I decided to make a PCB to mount the Encoders and switches on a single board that would be interfaced using the I2C bus.  The advantage is that there are less connections to the Main board (only uses one of the 10 way ribbon cables), has enough ports to include the switches on the encoders and has 2 left over that are used as outputs for LEDs.  Currently I have been using the LEDs for debugging the board, but they could be used to indicate more status.
 
 I did not like the heat generated from the original power supply and I had also blown a couple of them from shorting out one of the voltages when testing the other boards. I have used the PicoPSU in an OpenHPSDR project so designed a simple board to allow one of these to be plugged in and used. In addition it also has the speaker outputs. Note that you could use a standard ATX power supply as well. The advantage of the PicoPSU is that there are versions that will run from 13.8v.
