@@ -67,3 +67,12 @@ To connect the 5" touchscreen I bought a small 0.5mm FPC breakout board and sold
 ![FPC Breakout2](https://github.com/g0orx/T41-EP/blob/main/PXL_20230330_162140210.jpg)
 
 ![FPC Breakout3](https://github.com/g0orx/T41-EP/blob/main/PXL_20230330_162251928.jpg)
+
+
+## Front Panel Using Raspberry Pi Pico
+
+This is currently in development.  The Front Panel is a complete pcb with the switches, encoders, audio connections and the Display directly connected to it.  The back side has a Raspberry Pi Pico that is used to control the encoders and their switches and the touchscreen. The Raspberry Pi Pico is connected to the Teensy over the i2c bus.  The 18 push buttons are connected to the Keypad interface on the Display.
+
+A modified version of the Main Board plugs directly onto the back of the Front Panel PCB.
+
+![Front Panel 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2.png)
