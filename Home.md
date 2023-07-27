@@ -76,3 +76,7 @@ This is currently in development.  The Front Panel is a complete pcb with the sw
 A modified version of the Main Board plugs directly onto the back of the Front Panel PCB.
 
 ![Front Panel 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2.png)
+
+Fits prototype ...
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230727_154938059.jpg)
