@@ -83,7 +83,7 @@ First prototype ...
 
 Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards.
 
-The next version will have the Audio devices on the board (ala V12).
+The next version will have the Audio devices on the board like V12.
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
 
