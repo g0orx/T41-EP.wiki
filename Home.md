@@ -91,4 +91,16 @@ The next version will have the Audio devices on the board like V12.
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
 
-Latest version running well. These are some additional functions I have added.  The touch screen is working and allows touch to select a signal on the spectrum or waterfall and also touch and drag to move the frequency up/down. The Filter encoder switch will cycle through the AGC settings, the Volume encoder switch will cycle through using the encoder to change Volume, AGC Gain, Microphone level and Sidetone level. The Center Tune switch is used to change between VFA A and B.
+Latest version running well.
+
+These are some additional functions I have added:
+
+* The touch screen is working and allows touch to select a signal on the spectrum or waterfall and also touch and drag to move the frequency up/down.
+
+* The Filter encoder switch will cycle through the AGC settings.
+
+* The Volume encoder switch will cycle through using the encoder to change Volume, AGC Gain, Microphone level and Sidetone level.
+
+* The Center Tune encoder switch is used to change between VFA A and B.
+
+* The Kenwood microphone has PTT working and the Up/Down buttons tu change frequency.
