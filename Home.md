@@ -99,8 +99,8 @@ These are some additional functions I have added:
 
 * The Filter encoder switch will cycle through the AGC settings.
 
-* The Volume encoder switch will cycle through using the encoder to change Volume, AGC Gain, Microphone level and Sidetone level.
+* The Volume encoder switch will cycle through using the encoder to change Volume level, AGC Gain, Microphone level and Sidetone level.
 
-* The Center Tune encoder switch is used to change between VFA A and B.
+* The Center Tune encoder switch is used to change between VFO A and B.
 
-* The Kenwood microphone has PTT working and the Up/Down buttons tu change frequency.
+* The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
