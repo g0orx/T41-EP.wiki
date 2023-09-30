@@ -80,3 +80,9 @@ A modified version of the Main Board plugs directly onto the back of the Front P
 First prototype ...
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230727_154938059.jpg)
+
+Second prototype - Main Board now integrated with Front Panel rather than a plug in board...
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
