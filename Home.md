@@ -91,7 +91,7 @@ The next version will have the Audio devices on the board like V12.
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
 
-Latest version running well.
+Latest version is working well.
 
 These are some additional functions I have added:
 
