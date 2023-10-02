@@ -105,6 +105,8 @@ These are some additional functions I have added:
 
 * The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
 
+The Touchscreen was originally going to be connected to the an i2c port on the Teensy, but the amount of code required and the fact it required firmware to be loaded into the GSL1680 each time it was powered up, I decided to offload it to the Pico.
+
 ## Source Code, Gerbers and Schematics
 
 The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
