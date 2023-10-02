@@ -91,7 +91,7 @@ Second prototype - Main Board now integrated with Front Panel rather than a plug
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
 
-Latest version is working well.
+Latest version is working well. It is designed to work with the V12 RF (QSD/QSE) board but as I do not have one currently the Main board is connected to an Adafruit Si5351 board which provides the clocks for the V11 QSD and QSE boards.
 
 These are some additional functions I have added:
 
