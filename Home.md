@@ -83,7 +83,7 @@ First prototype ...
 
 ## Front Panel Using Raspberry Pi Pico - Second Prototype
 
-Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board".
+Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board". Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
 
