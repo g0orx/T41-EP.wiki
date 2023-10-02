@@ -105,7 +105,7 @@ These are some additional functions I have added:
 
 * The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
 
-### Source Code
+## Source Code, Gerbers and Schematics
 
 The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
 
@@ -114,3 +114,5 @@ My modified RA8875 code to support the Kepad is at https://github.com/g0orx/RA88
 My updated GSL1680 code for the Capacitive Touchscreen is at https://github.com/g0orx/GSL1680.
 
 SDT source code to be released soon.
+
+Gerbers and Schematics to be released soon.
