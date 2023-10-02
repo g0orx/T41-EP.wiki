@@ -104,3 +104,13 @@ These are some additional functions I have added:
 * The Center Tune encoder switch is used to change between VFO A and B.
 
 * The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
+
+### Source Code
+
+The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
+
+My modified RA8875 code to support the Kepad is at https://github.com/g0orx/RA8875.
+
+My updated GSL1680 code for the Capacitive Touchscreen is at https://github.com/g0orx/GSL1680.
+
+SDT source code to be released soon.
