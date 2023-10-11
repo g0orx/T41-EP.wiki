@@ -56,7 +56,9 @@ SDT source code to be released soon.
 
 Gerbers and Schematics to be released soon.
 
-## **Note that the MCP23017 Front Panel has been changed to use Wire1 I2C interface and the latest Gerbers (1.5) have been modified to use the existing IDC connector without changes to the Main Board**
+## Front Panel using MCP23017 port expanders.
+
+**Note that the MCP23017 Front Panel has been changed to use Wire1 I2C interface and the latest Gerbers (1.5) have been modified to use the existing IDC connector without changes to the Main Board**
 
 I have made the following changes to my version of the T41-EP SDT.
 
@@ -67,8 +69,6 @@ Having used the MCP23017 port expander in a previous project I decided to make a
 I did not like the heat generated from the original power supply and I had also blown a couple of them from shorting out one of the voltages when testing the other boards. I have used the PicoPSU in an OpenHPSDR project so designed a simple board to allow one of these to be plugged in and used. In addition it also has the speaker outputs. Note that you could use a standard ATX power supply as well. The advantage of the PicoPSU is that there are versions that will run from 13.8v.
 
 Below are some images of the boards.
-
-## Front Panel using MCP23017 port expanders.
 
    The front panel consists of 2 MCP23017 16 bit I/O port expanders.
    Each device is controlled through the I2C bus and the devices use the I2C address 0x20 and 0x21.
