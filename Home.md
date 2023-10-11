@@ -6,13 +6,23 @@ This is currently in development.  The Front Panel is a complete pcb with the sw
 
 The Touchscreen was originally going to be connected to the an i2c port on the Teensy 4.1, but the amount of code required and the fact it required firmware to be loaded into the GSL1680 each time it was powered up, I decided to offload it to the Pico to save memory space on the Teensy 4.1.
 
-Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board". Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
+Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The display controller board has the notation "Ver 2.2 RA8875 Controller Board". Note that this has different pinout to the display board that has the notation Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
+
+#Note that there are 2 5" RA8875 Display Boards that have been sold by buydisplay.com. This one requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout.
+
+This is the correct version for Front Panel 2:
+
+![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132354674.jpg)
+
+This is the earlier version that is not pin compatible:
+
+![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132440181.jpg)
 
 Latest version is working well. It is designed to work with the V12 RF (QSD/QSE) board but as I do not have one currently the Main board is connected to an Adafruit Si5351 board which provides the clocks for the V11 QSD and QSE boards.
 
