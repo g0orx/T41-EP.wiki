@@ -1,6 +1,56 @@
 # T41-EP Wiki
 
-## **Note that the Front Panel has been changed to use Wire1 I2C interface and the latest Gerbers (1.5) have been modified to use the existing IDC connector without changes to the Main Board**
+## Front Panel Using Raspberry Pi Pico
+
+This is currently in development.  The Front Panel is a complete pcb with the switches, encoders, audio connections and the Display directly connected to it.  The back side has a Raspberry Pi Pico that is used to control the encoders and their switches and the touchscreen. The Raspberry Pi Pico is connected to the Teensy over the i2c bus.  The 18 push buttons are connected to the Keypad interface on the Display.
+
+A modified version of the Main Board plugs directly onto the back of the Front Panel PCB.
+
+![Front Panel 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2.png)
+
+First prototype ...
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230727_154938059.jpg)
+
+## Front Panel Using Raspberry Pi Pico - Second Prototype
+
+Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board". Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
+
+Latest version is working well. It is designed to work with the V12 RF (QSD/QSE) board but as I do not have one currently the Main board is connected to an Adafruit Si5351 board which provides the clocks for the V11 QSD and QSE boards.
+
+These are some additional functions I have added:
+
+* The touch screen is working and allows touch to select a signal on the spectrum or waterfall and also touch and drag to move the frequency up/down.
+
+* The Filter encoder switch will cycle through the AGC settings.
+
+* The Volume encoder switch will cycle through using the encoder to change Volume level, AGC Gain, Microphone level and Sidetone level.
+
+* The Center Tune encoder switch is used to change between VFO A and B.
+
+* The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
+
+The Touchscreen was originally going to be connected to the an i2c port on the Teensy, but the amount of code required and the fact it required firmware to be loaded into the GSL1680 each time it was powered up, I decided to offload it to the Pico.
+
+## Source Code, Gerbers and Schematics
+
+The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
+
+My modified RA8875 code to support the Kepad is at https://github.com/g0orx/RA8875.
+
+My updated GSL1680 code for the Capacitive Touchscreen is at https://github.com/g0orx/GSL1680.
+
+SDT source code to be released soon.
+
+Gerbers and Schematics to be released soon.
+
+## **Note that the MCP23017 Front Panel has been changed to use Wire1 I2C interface and the latest Gerbers (1.5) have been modified to use the existing IDC connector without changes to the Main Board**
 
 I have made the following changes to my version of the T41-EP SDT.
 
@@ -69,52 +119,3 @@ To connect the 5" touchscreen I bought a small 0.5mm FPC breakout board and sold
 ![FPC Breakout3](https://github.com/g0orx/T41-EP/blob/main/PXL_20230330_162251928.jpg)
 
 
-## Front Panel Using Raspberry Pi Pico
-
-This is currently in development.  The Front Panel is a complete pcb with the switches, encoders, audio connections and the Display directly connected to it.  The back side has a Raspberry Pi Pico that is used to control the encoders and their switches and the touchscreen. The Raspberry Pi Pico is connected to the Teensy over the i2c bus.  The 18 push buttons are connected to the Keypad interface on the Display.
-
-A modified version of the Main Board plugs directly onto the back of the Front Panel PCB.
-
-![Front Panel 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2.png)
-
-First prototype ...
-
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230727_154938059.jpg)
-
-## Front Panel Using Raspberry Pi Pico - Second Prototype
-
-Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board". Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
-
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110626031.jpg)
-
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
-
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
-
-Latest version is working well. It is designed to work with the V12 RF (QSD/QSE) board but as I do not have one currently the Main board is connected to an Adafruit Si5351 board which provides the clocks for the V11 QSD and QSE boards.
-
-These are some additional functions I have added:
-
-* The touch screen is working and allows touch to select a signal on the spectrum or waterfall and also touch and drag to move the frequency up/down.
-
-* The Filter encoder switch will cycle through the AGC settings.
-
-* The Volume encoder switch will cycle through using the encoder to change Volume level, AGC Gain, Microphone level and Sidetone level.
-
-* The Center Tune encoder switch is used to change between VFO A and B.
-
-* The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
-
-The Touchscreen was originally going to be connected to the an i2c port on the Teensy, but the amount of code required and the fact it required firmware to be loaded into the GSL1680 each time it was powered up, I decided to offload it to the Pico.
-
-## Source Code, Gerbers and Schematics
-
-The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
-
-My modified RA8875 code to support the Kepad is at https://github.com/g0orx/RA8875.
-
-My updated GSL1680 code for the Capacitive Touchscreen is at https://github.com/g0orx/GSL1680.
-
-SDT source code to be released soon.
-
-Gerbers and Schematics to be released soon.
