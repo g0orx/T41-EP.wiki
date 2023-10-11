@@ -32,9 +32,14 @@ These are some additional functions I have added:
 
 * The Volume encoder switch will cycle through using the encoder to change Volume level, AGC Gain, Microphone level and Sidetone level.
 
+* The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
+
 * The Center Tune encoder switch is used to change between VFO A and B.
 
-* The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
+* User 1 has been re-assigned to Copy VFO-A to VFO-B.
+
+* User 2 has been re-assigned to Copy VFO-B to VFO-A.
+
 
 The Touchscreen was originally going to be connected to the an i2c port on the Teensy, but the amount of code required and the fact it required firmware to be loaded into the GSL1680 each time it was powered up, I decided to offload it to the Pico.
 
