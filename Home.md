@@ -4,14 +4,6 @@
 
 This is currently in development.  The Front Panel is a complete pcb with the switches, encoders, audio connections and the Display directly connected to it.  The back side has a Raspberry Pi Pico that is used to control the encoders and their switches and the touchscreen. The Raspberry Pi Pico is connected to the Teensy over the i2c bus.  The 18 push buttons are connected to the Keypad interface on the Display.
 
-A modified version of the Main Board plugs directly onto the back of the Front Panel PCB.
-
-![Front Panel 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2.png)
-
-First prototype ...
-
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230727_154938059.jpg)
-
 ## Front Panel Using Raspberry Pi Pico - Second Prototype
 
 Second prototype - Main Board now integrated with Front Panel rather than a plug in board, but still using plug in Audio boards. The next version will have the Audio devices on the board like V12. This version is using the newer 5" display from BuyDisplay.com that has the touchscreen i2c interface accessible from the JP1 header pins. The Controller board has the notation "Ver 2.2 RA8875 Controller Board". Also note that the Teensy Audio Adapter board is not plugged onto the back of the Teensy.
