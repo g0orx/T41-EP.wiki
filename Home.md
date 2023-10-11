@@ -12,8 +12,6 @@ Second prototype - Main Board now integrated with Front Panel rather than a plug
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
 
-![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
-
 #Note that there are 2 5" RA8875 Display Boards that have been sold by buydisplay.com. This one requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout.
 
 This is the correct version for Front Panel 2:
@@ -25,6 +23,8 @@ This is the earlier version that is not pin compatible (Note the touch screen i2
 ![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132440181.jpg)
 
 Latest version is working well. It is designed to work with the V12 RF (QSD/QSE) board but as I do not have one currently the Main board is connected to an Adafruit Si5351 board which provides the clocks for the V11 QSD and QSE boards.
+
+![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_122827375.jpg)
 
 These are some additional functions I have added:
 
