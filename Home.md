@@ -12,7 +12,7 @@ Second prototype - Main Board now integrated with Front Panel rather than a plug
 
 ![Front Panel 2 Prototype](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20230930_110641382.jpg)
 
-# Note that there are 2 different 5" RA8875 Display Boards that have been sold by buydisplay.com. This one requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout.
+# Note that there are 2 different 5" RA8875 Display Boards that have been sold by buydisplay.com. This one requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout. They both say Ver 2.2.
 
 This is the correct version for Front Panel 2:
 
