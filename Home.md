@@ -18,7 +18,7 @@ This is the correct version for Front Panel 2:
 
 ![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132354674.jpg)
 
-This is the earlier version that is not pin compatible (Note the touch screen i2c interface is just a hanging cable not connected to the board):
+This is the earlier version that is not pin compatible. This is the one currently described in the book. Note the touch screen i2c interface is just a hanging cable not connected to the board.:
 
 ![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132440181.jpg)
 
