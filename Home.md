@@ -16,11 +16,11 @@ Second prototype - Main Board now integrated with Front Panel rather than a plug
 
 Note that there are 2 different 5" RA8875 Display Boards that have been sold by buydisplay.com. This Front Panel requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout. They both say Ver 2.2.
 
-This is the correct version for Front Panel 2:
+Below is the correct version for Front Panel 2:
 
 ![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132354674.jpg)
 
-This is the earlier version that is not pin compatible. This is the one currently described in the book. Note the touch screen i2c interface is just a hanging cable not connected to the board.:
+Below is the earlier version that is not pin compatible. This is the one currently described in the book. Note the touch screen i2c interface is just a hanging cable not connected to the board.:
 
 ![Front Panel 2 Display](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/PXL_20231011_132440181.jpg)
 
