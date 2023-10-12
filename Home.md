@@ -116,7 +116,7 @@ PicoPSU - DC DC Converter
 
 ## Touchscreen
 
-To connect the 5" touchscreen I bought a small 0.5mm FPC breakout board and soldered 6 header pins on the reverse side to the connector. I also soldered a 2.2K pullup resistor between the SDA and SCL pins to 3.3v. I then used the center mounting hole on the display to attach the breakout board.
+To connect the 5" touchscreen, on the original display,  I bought a small 0.5mm FPC breakout board and soldered 6 header pins on the reverse side to the connector. I also soldered a 2.2K pullup resistor between the SDA and SCL pins to 3.3v. I then used the center mounting hole on the display to attach the breakout board.
 
 ![FPC Breakout1](https://github.com/g0orx/T41-EP/blob/main/PXL_20230330_162130097.jpg)
 
