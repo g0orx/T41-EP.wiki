@@ -14,7 +14,7 @@ Second prototype - Main Board now integrated with Front Panel rather than a plug
 
 # RA8875 Display Board
 
-Note that there are 2 different 5" RA8875 Display Boards that have been sold by buydisplay.com. This one requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout. They both say Ver 2.2.
+Note that there are 2 different 5" RA8875 Display Boards that have been sold by buydisplay.com. This Front Panel requires the latest version that has the Capacitive Touch Screen integrated and has a different pinout. They both say Ver 2.2.
 
 This is the correct version for Front Panel 2:
 
