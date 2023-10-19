@@ -44,6 +44,8 @@ These are some additional functions I have added:
 
 * User2 switch has been re-assigned to Copy VFO-B to VFO-A.
 
+* The Fine Tune encoder switch is used to SWAP VFO A and B.
+
 ## Source Code, Gerbers and Schematics
 
 The latest code for the Raspberry Pi Pico is at https://github.com/g0orx/pico_frontpanel.
