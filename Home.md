@@ -38,13 +38,13 @@ These are some additional functions I have added:
 
 * The Kenwood microphone has PTT working and the Up/Down buttons to change frequency.
 
-* The Center Tune encoder switch is used to change between VFO A and B.
+* The Center Tune encoder switch is used to change between VFO-A and VFO-B.
 
 * User1 switch has been re-assigned to Copy VFO-A to VFO-B.
 
 * User2 switch has been re-assigned to Copy VFO-B to VFO-A.
 
-* The Fine Tune encoder switch is used to SWAP VFO A and B.
+* The Fine Tune encoder switch is used to Swap VFO-A and VFO-B.
 
 ## Source Code, Gerbers and Schematics
 
