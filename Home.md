@@ -6,9 +6,9 @@ One of my dislikes was lack of any indication that there was audio coming from t
 
 I have made some changes to the code to display the audio waveform when transmitting.
 
-![CW audio display](https://github.com/g0orx/T41-EP/blob/main/cw.png)
-
 ![Voice audio display](https://github.com/g0orx/T41-EP/blob/main/voice.png)
+
+![CW audio display](https://github.com/g0orx/T41-EP/blob/main/cw.png)
 
 
 ## Front Panel Using Raspberry Pi Pico - Second Prototype
