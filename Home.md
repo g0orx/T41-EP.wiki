@@ -6,10 +6,12 @@ One of my dislikes was lack of any indication that there was audio coming from t
 
 I have made some changes to the code to display the audio waveform when transmitting.
 
-Voice:
+**Voice**
+
 ![Voice audio display](https://github.com/g0orx/T41-EP/blob/main/voice.png)
 
-CW:
+**CW**
+
 ![CW audio display](https://github.com/g0orx/T41-EP/blob/main/cw.png)
 
 
