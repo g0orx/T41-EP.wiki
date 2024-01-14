@@ -1,5 +1,16 @@
 # T41-EP Wiki
 
+## Code changes to display audio waveform when transmitting
+
+One of my dislikes was lack of any indication that there was audio coming from the microphone other than monitoring the the transmitted signal on another radio.
+
+I have made some changes to the code to display the audio waveform when transmitting.
+
+![CW audio display](https://github.com/g0orx/T41-EP/blob/main/cw.png)
+
+![Voice audio display](https://github.com/g0orx/T41-EP/blob/main/voice.png)
+
+
 ## Front Panel Using Raspberry Pi Pico - Second Prototype
 
 This is currently in development.  The Front Panel is a complete pcb with the switches, encoders, audio connections and the Display directly connected to it.  The back side has a Raspberry Pi Pico that is used to control the encoders and their switches, the touchscreen and the 2 LEDs. The Raspberry Pi Pico is connected to the Teensy over the i2c bus.  The 18 push buttons are connected to the Keypad interface on the Display.
