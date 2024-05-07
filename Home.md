@@ -1,5 +1,9 @@
 # T41-EP Wiki
 
+## T41-EP 2nd Receiver
+
+![Dual RX](https://github.com/g0orx/T41-EP/blob/main/Dual-RX/dual-rx.png)
+
 ## Latest version of 7 inch Pico Front Panel
 
 Now has 20 push buttons as there is space for the 2 extra as the RA8875 supports a 4x5 matrix.
