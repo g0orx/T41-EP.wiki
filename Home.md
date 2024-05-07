@@ -2,13 +2,15 @@
 
 ## T41-EP 2nd Receiver
 
-Early testing of code for second receiver. Currently using SW18 (User-2) to select receiver that is being controlled (i.e. tuning, AF gain, tune step, etc). A big problem is screen space. The VFO for each receiver displays the Mode and Filter and AFGain. The tuneing step is shown by underlining the digit in the frequency display. Currently Audio from first RX is on the left channel and second RX on the right channel.
+Early testing of code for second receiver. Currently using SW18 (User-2) to select receiver that is being controlled (i.e. tuning, AF gain, tune step, etc). The selected receiver displays the VFO in Green. A big problem is screen space. The VFO for each receiver displays the Mode and Filter and AFGain. The tune step is shown by underlining the digit in the frequency display. Currently Audio from first RX is on the left channel and second RX on the right channel.
 
-The switch on the volume encoder is used to to change the function of the volume encoder for AFGain, RFGain, MicGain, AGCGain and Frequency correction for the selected receiver.
+The switch on the volume encoder is used to to change the function of the volume encoder for AFGain, RFGain, MicGain, AGCGain and Frequency correction for the selected receiver. Frequency correction currently uses an external signal source.
 
 The switch on the tuning encoder swaps the VFO-A and VFO-B frequencies for the selected receiver.
 
 Still very much a prototype and currently receive only.
+
+I am using some of the original T41 code for processing the IQ samples, but have refactored it to be a C++ class which allows me to instantiate 2 copies, one for each receiver. I am also experimenting using Teensy Threads, one for each receiver, plus some others to handle the UI interface.
 
 ![Dual RX](https://github.com/g0orx/T41-EP/blob/main/Dual-RX/dual-rx.png)
 
