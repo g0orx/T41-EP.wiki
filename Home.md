@@ -2,6 +2,8 @@
 
 ## T41-EP 2nd Receiver
 
+Early testing of code for second receiver.
+
 ![Dual RX](https://github.com/g0orx/T41-EP/blob/main/Dual-RX/dual-rx.png)
 
 ## Latest version of 7 inch Pico Front Panel
