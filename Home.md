@@ -1,5 +1,16 @@
 # T41-EP Wiki
 
+## Latest version of 7 inch Pico Front Panel
+
+Now has 20 push buttons as there is space for the 2 extra as the RA8875 supports a 4x5 matrix.
+
+Now uses the V12 Main Board by using headers with extended pins on the Teensy (11mm) so the main board can be plugged into the Front Panel.
+
+Also the Front Panel has a connector for the 2nd RX board so there is no requirement to make changes on the Main Board Encoder connector.
+
+![Front Panel 2 Latest](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/FrontPanel2-7-M.png)
+
+
 ## Code changes to display audio waveform when transmitting
 
 One of my dislikes was lack of any indication that there was audio coming from the microphone other than monitoring the transmitted signal on another radio.
