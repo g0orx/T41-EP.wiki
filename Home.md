@@ -2,7 +2,7 @@
 
 ## Switch Matrix for RA8875 Display
 
-I have put together a keypad replacement that can be used to connect to the Display RA8875 Controller board keypad interface.
+I have put together a keypad replacement that can be used to connect to the Display RA8875 Controller board keypad interface (JP2).
 
 I have a version of the RA8875 library that I added the support for the keypad.
 
