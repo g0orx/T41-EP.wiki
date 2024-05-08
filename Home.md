@@ -10,11 +10,10 @@ No setup required for the switches. The library supports long pushes as well.
 
 Note that the controller board does not come with this enabled as standard. You need to add 5 100k ohm resistors to the board.
 
--- From the Datasheet
+From the Datasheet:
 
-Note: The keyboard is disabled by default. Please leave J1 to J5 open and R4 to R8 is with 100k ohm if you want to
-enable.
---
+"Note: The keyboard is disabled by default. Please leave J1 to J5 open and R4 to R8 is with 100k ohm if you want to
+enable."
 
 ![keypad front](https://github.com/g0orx/T41-EP/blob/main/keypad/Keypad-front.png)
 
