@@ -4,7 +4,9 @@
 
 I have put together a keypad replacement that can be used to connect to the Display RA8875 Controller board keypad interface.
 
-I have a version of the RA8875 library that I added the support for the keypad/
+I have a version of the RA8875 library that I added the support for the keypad.
+
+No setup required for the switches. The library supports long pushes as well.
 
 ![keypad front](https://github.com/g0orx/T41-EP/blob/main/keypad/Keypad-front.png)
 
