@@ -1,5 +1,15 @@
 # T41-EP Wiki
 
+## Switch Matrix for RA8875 Display
+
+I have put together a keypad replacement that can be used to connect to the Display RA8875 Controller board keypad interface.
+
+I have a version of the RA8875 library that I added the support for the keypad/
+
+![keypad front](https://github.com/g0orx/T41-EP/blob/main/keypad/Keypad-front.png)
+
+![keypad back](https://github.com/g0orx/T41-EP/blob/main/keypad/Keypad-back.png)
+
 ## T41-EP 2nd Receiver
 
 Early testing of code for second receiver. Currently using SW18 (User-2) to select receiver that is being controlled (i.e. tuning, AF gain, tune step, etc). The selected receiver displays the VFO in Green. A big problem is screen space. The VFO for each receiver displays the Mode and Filter and AFGain. The tune step is shown by underlining the digit in the frequency display. Currently Audio from first RX is on the left channel and second RX on the right channel.
