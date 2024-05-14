@@ -1,10 +1,12 @@
 # T41-EP Wiki
 
-## Front Panel 2 (Pico version)
+## Front Panel 2 (RPi Pico)
 
 First mechanical check of latest 7" Front Panel using the RPi Pico.
 
 The V12 Main board uses 11mm extended headers for the Teensy so that it can be plugged onto the back of the Front Panel board.
+
+The images below show the V12 Main board, K9HZ Hat offset board, Teensy 4.1, Teensy Audio Adapter all stacked onto the back of the front panel.
 
 ![stack 1](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack1.png)
 
