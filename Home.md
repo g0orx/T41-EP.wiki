@@ -4,7 +4,7 @@
 
 First mechanical check of latest 7" Front Panel using the RPi Pico.
 
-The V12 Main board uses 11mm extended headers for the Teensy so that it can be plugged onto the back of the Front Panel board.
+The V12 Main board uses headers for the Teensy 4.1 with 11mm extended pins so that it can be plugged onto the back of the Front Panel board.
 
 The images below show the V12 Main board, K9HZ Hat offset board, Teensy 4.1, Teensy Audio Adapter all stacked onto the back of the front panel.
 
