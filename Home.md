@@ -1,5 +1,15 @@
 # T41-EP Wiki
 
+## Front Panel 2 (Pico version)
+
+First mechanical check of latest 7" Front Panel using the RPi Pico.
+
+The V12 Main board uses 11mm extended headers for the Teensy so that it can be plugged onto the back of the Front Panel board.
+
+![stack 1](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack1.png)
+
+![stack 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack2.png)
+
 ## Switch Matrix for RA8875 Display
 
 I have put together a keypad replacement that can be used to connect to the Display RA8875 Controller board keypad interface (JP2).
