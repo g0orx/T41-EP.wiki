@@ -8,6 +8,8 @@ The V12 Main board uses headers for the Teensy 4.1 with 11mm extended pins so th
 
 The images below show the V12 Main board, K9HZ Hat offset board, Teensy 4.1, Teensy Audio Adapter all stacked onto the back of the front panel.
 
+![stack 1](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack0.png)
+
 ![stack 1](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack1.png)
 
 ![stack 2](https://github.com/g0orx/T41-EP/blob/main/FrontPanel2/stack2.png)
